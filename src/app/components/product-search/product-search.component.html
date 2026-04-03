@@ -1,0 +1,22 @@
+<div class="form-group">
+    <input type="text"
+    [formControl]="searchControl"
+    class="form-control"
+    >
+</div>
+
+<hr>
+<div class="row" *ngIf="productsArr.length >0">
+    <div class="col-md-4 mb-4" *ngFor="let product of productsArr">
+        <div class="card">
+            <div class="card-header">
+                <h2>
+                    {{product.title}}
+                </h2>
+                <div class="card-body">
+                    <img [src]="product.images[0]" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
